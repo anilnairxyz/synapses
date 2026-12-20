@@ -4,17 +4,18 @@ A personal exploration of frontier AI through small, hands-on reproductions of m
 
 ## Epics
 
-Five epics, each answering one research question. Boundaries between them: [`planning/synapses_epics_22-11-2026.md`](planning/synapses_epics_22-11-2026.md).
+Six epics, each answering one research question. Boundaries between them: [`planning/synapses_epics_22-11-2026.md`](planning/synapses_epics_22-11-2026.md).
 
 | Epic | Research question | Status | Plan |
 | ---- | ----------------- | ------ | ---- |
-| Epic 1: Representations to mechanisms | How do neural networks encode information and implement computation? | Paused (2026-11-03) | [`planning/epic1_plan_12-07-2026.md`](planning/epic1_plan_12-07-2026.md) |
+| Epic 1: Representation learning | What structure do networks learn, and how do features emerge during training? | Paused (2026-11-03) | [`planning/epic1_plan_12-07-2026.md`](planning/epic1_plan_12-07-2026.md) |
 | **Epic 2: Confidence and honesty** | Does an LLM know what it knows, and communicate it faithfully? | **Active** | [`planning/epic2_plan_03-11-2026.md`](planning/epic2_plan_03-11-2026.md) |
-| Epic 3: Learning and behavioural alignment | How do training objectives shape representations, reasoning and behaviour? | Proposed | not yet |
-| Epic 4: Epistemics and reasoning | How do AI systems form, revise and justify beliefs? | Proposed | not yet |
-| Epic 5: AI ethics and societal epistemics | How does AI affect human knowledge, autonomy and society? | Exploratory | not yet |
+| **Epic 3: Mechanistic interpretability** | How do LLMs implement what they do, established causally? | **Active from Dec 2026** | not yet |
+| Epic 4: Learning and behavioural alignment | How do training objectives shape representations, reasoning and behaviour? | Proposed | not yet |
+| Epic 5: Epistemics and reasoning | How do AI systems form, revise and justify beliefs? | Proposed | not yet |
+| Epic 6: AI ethics and societal epistemics | How does AI affect human knowledge, autonomy and society? | Exploratory | not yet |
 
-**Epic 1, where it stopped.** Phase 1 (VAE) is complete with [`RESULTS.md`](experiments/epic1/phase1_vae/RESULTS.md). Phase 2 (SSL) has SimCLR, SimSiam and VICReg built, analysed and posted. Not done: the Phase 2 side-by-side comparison (Step 6), I-JEPA (Step 7), the Phase 2 close-out, and Phases 3–4 (SAEs, mech interp). Code, plans and checkpoints stay in place so it can be resumed.
+**Epic 1, where it stopped.** Phase 1 (VAE) is complete with [`RESULTS.md`](experiments/epic1/phase1_vae/RESULTS.md). Phase 2 (SSL) has SimCLR, SimSiam and VICReg built, analysed and posted. Not done: the Phase 2 side-by-side comparison (Step 6), I-JEPA (Step 7), the Phase 2 close-out, and Phase 3 (SAEs). Mechanistic interpretability, originally Epic 1 Phase 4, is now Epic 3. Code, plans and checkpoints stay in place so it can be resumed.
 
 ## Hardware & Dev Setup
 
@@ -81,12 +82,12 @@ planning/                 Planning: epic structure, one master plan per epic, pe
 src/synapses/             Shared library (device helpers, models, viz — grows over time)
 scripts/                  Runnable utilities (check_setup.py)
 experiments/
-  epic1/                  Epic 1 — representations to mechanisms
+  epic1/                  Epic 1 — representation learning
     phase1_vae/           Phase 1 — VAE / representation learning
     phase2_ssl/           Phase 2 — self-supervised learning
     phase3_sae/           Phase 3 — sparse autoencoders
-    phase4_mech_interp/   Phase 4 — mechanistic interpretability
   epic2/                  Epic 2 — confidence and honesty
+  epic3/                  Epic 3 — mechanistic interpretability
 notebooks/                Exploration notebooks
 data/                     Datasets (gitignored)
 outputs/                  Generated artifacts: images, checkpoints, plots (gitignored)
