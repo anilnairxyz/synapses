@@ -114,15 +114,19 @@ Two focused, reusable experiments, one per cluster. The deliverable for each is 
 | A. Causal introspection | Extend the Phase 2 confidence work with activation patching and strong controls: separate information encoded internally from information actually used in a self-report. Reuses existing models, probes and pipelines, and answers the Apart reviewers. | 8, 21, 26, 27 (and #16, #29 if revisited) | Epic 3 (MI), cross-referencing Epic 2 |
 | B. Multi-agent experimental science | Reproduce a small published cooperation/coordination experiment; change incentives, information visibility or communication under control; test a preregistered hypothesis with quantified uncertainty. API-driven, so it runs on the Mac. The Apart project was done in a weekend, so a focused attempt is realistic. | 3, 14, 23, 24 | New; file under Epic 5 (collective epistemics) or a multi-agent epic if it grows |
 
-Stream A first (it builds on what exists), then stream B. Both can continue into January after submission.
+The streams run in series: stream A first (it builds on what exists), then stream B. Application preparation runs in parallel with both from the start. Stream B can continue into January after submission.
 
 ## 7. Approximate schedule
 
-- **24–27 December:** Deep-read the eight proposals and their cited literature; check prerequisites, workload, meeting hours and application questions. Fix the scope of both streams.
-- **28 December–3 January:** Stream A. Start the common application evidence base in parallel.
-- **4–8 January:** Stream B (first results), and draft the selection answers.
-- **9–12 January:** Tailor and submit in priority order; buffer before the 13 January deadline (end of day AoE).
-- **After submission:** continue both streams through January.
+Two tracks from day one: the research streams in series, and application preparation alongside them throughout.
+
+| Dates | Research (in series) | Applications (in parallel) |
+|---|---|---|
+| 24–27 Dec | Fix stream A's scope | Deep-read the eight proposals and cited papers; check prerequisites, meeting hours, questions |
+| 28 Dec–3 Jan | Stream A: causal introspection | Common evidence base (CV, research summary, links); first drafts for the model-psychology projects (#8, #21, #26, #27) |
+| 4–8 Jan | Stream B: multi-agent reproduction | First drafts for the multi-agent projects (#3, #14, #23, #24); fold stream A results into the model-psychology answers |
+| 9–12 Jan | Stream B continues | Final tailoring and submission in priority order; buffer before 13 Jan (end of day AoE) |
+| After 13 Jan | Stream B to completion and write-up | — |
 
 ## 8. Open decisions and checks
 
