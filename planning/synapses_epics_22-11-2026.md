@@ -92,7 +92,7 @@ A reading, thinking and writing epic to begin with, not an experimental one. Can
 
 ## Outside the epics
 
-- **External engagement** (SPAR, MATS, Apart, Anthropic and other research organisations) is a parallel career and collaboration track that can draw on any epic. Current priorities: MATS Summer 2027 (deadline 10 Jan 2027) and SPAR Spring 2027 (13 Jan 2027); further Apart sprints deprioritised. Planning for this track lives in [`external/`](external/), starting with the [SPAR research-domain exploration](external/spar_research_domains_22-12-2026.md).
+- **External engagement** (SPAR, MATS, Apart, Anthropic and other research organisations) is a parallel career and collaboration track that can draw on any epic. Current priorities: MATS Summer 2027 (deadline 10 Jan 2027) and SPAR Spring 2027 (13 Jan 2027); further Apart sprints deprioritised. Planning for this track lives in [`external/`](external/), starting with the [SPAR research-domain exploration](external/spar_research_domains_22-12-2026.md), the [project ratings](external/spar_ratings_24-12-2026.md) and the [application plan](external/spar_application_plan_24-12-2026.md).
 - **Evaluation infrastructure** (Inspect-based tasks, judges, gold sets) is shared tooling, built as each epic needs it, not a phase of any one epic. Reusable code goes in `src/synapses/` as usual.
 
 ## Open
