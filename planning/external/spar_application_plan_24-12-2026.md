@@ -114,24 +114,33 @@ Two focused, reusable experiments, one per cluster. The deliverable for each is 
 | A. Causal introspection | Extend the Phase 2 confidence work with activation patching and strong controls: separate information encoded internally from information actually used in a self-report. Reuses existing models, probes and pipelines, and answers the Apart reviewers. | 8, 21, 26, 27 (and #16, #29 if revisited) | Epic 3 (MI), cross-referencing Epic 2 |
 | B. Multi-agent experimental science | Reproduce a small published cooperation/coordination experiment; change incentives, information visibility or communication under control; test a preregistered hypothesis with quantified uncertainty. API-driven, so it runs on the Mac. The Apart project was done in a weekend, so a focused attempt is realistic. | 3, 14, 23, 24 | New; file under Epic 5 (collective epistemics) or a multi-agent epic if it grows |
 
-The streams run in series: stream A first (it builds on what exists), then stream B. Application preparation runs in parallel with both from the start. Stream B can continue into January after submission.
+The streams run in series, starting immediately: stream A first (it builds on what exists), then stream B. No separate up-front reading phase: each project's proposal and cited papers are read when its application comes up. Stream B can continue into January after submission.
 
 ## 7. Approximate schedule
 
-Two tracks from day one: the research streams in series, and application preparation alongside them throughout.
+Two tracks in parallel from day one.
 
-| Dates | Research (in series) | Applications (in parallel) |
-|---|---|---|
-| 24–27 Dec | Fix stream A's scope | Deep-read the eight proposals and cited papers; check prerequisites, meeting hours, questions |
-| 28 Dec–3 Jan | Stream A: causal introspection | Common evidence base (CV, research summary, links); first drafts for the model-psychology projects (#8, #21, #26, #27) |
-| 4–8 Jan | Stream B: multi-agent reproduction | First drafts for the multi-agent projects (#3, #14, #23, #24); fold stream A results into the model-psychology answers |
-| 9–12 Jan | Stream B continues | Final tailoring and submission in priority order; buffer before 13 Jan (end of day AoE) |
-| After 13 Jan | Stream B to completion and write-up | — |
+**Research:** stream A (from 24 Dec), then stream B (from about 3–4 Jan), continuing after submission.
+
+**Applications:** one project at a time, completed and submitted before moving on, in this order. Projects whose answers do not depend on stream results go first; those that benefit from stream A or B wait until it has results.
+
+| Order | # | Project | Depends on | Why this position |
+|---:|---|---|---|---|
+| 1 | 27 | Testing for Epistemic Sycophancy | — | Apart work is direct evidence; closest to Epic 2 |
+| 2 | 26 | Understanding Self-Awareness in LLMs | — | Essay and paper critique; no new results needed |
+| 3 | 8 | Ambitious Science of Model Psychology | — | Broad agenda; Apart work suffices |
+| 4 | 14 | Concordia Models of Social Norm Dynamics | — | Short selection question |
+| 5 | 24 | Multi-Agent Security | — (B helps) | Rests on the information-theory and cryptography background |
+| 6 | 21 | Pretense or Realization? | Stream A | Asks for an experiment on activations; patching experience from A |
+| 7 | 3 | Understanding Misalignment Science in Agent Swarms | Stream B | Multi-agent evidence from B |
+| 8 | 23 | Monitoring Covert Coordination | Stream B | Asks for a past LM project, ideally multi-agent or interpretability |
+
+Target pace: roughly one application every one to two days, so 1–5 are done in the first week and 6–8 between about 5 and 12 January. Submit each as soon as it is ready rather than batching at the deadline (13 January, end of day AoE).
 
 ## 8. Open decisions and checks
 
 - Confirm the final eight (section 4) and the reserves.
-- Ask #26 and #27 for meeting hours (none listed).
+- Ask #26 and #27 for meeting hours (none listed); #8 and #14 list none either.
 - Confirm #23 and #24 accept an absolute 20-hour maximum including meetings.
 - Choose the reproduction target for each stream after the deep reading.
 - MATS is reviewed separately; this plan covers SPAR only.
