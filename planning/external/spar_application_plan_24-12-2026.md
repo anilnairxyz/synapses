@@ -89,7 +89,7 @@ About eight applications, each tailored: mentors select mainly on the selection 
 | 8 | Ambitious Science of Model Psychology (Geodesic) | Model psychology | 8 | 15 | 2+ h/wk; mentor keen on people new to the field |
 | 21 | Pretense or Realization? (Rochester) | Model psychology | 8 | 10 | Internals strand uses patching and probes; meets 15:00–20:00 UTC |
 | 26 | Understanding Self-Awareness in LLMs (Ackerman) | Model psychology | 8 | 16 | No meeting hours listed: ask |
-| 27 | Testing for Epistemic Sycophancy (Imperial / Google DeepMind) | Epistemics | 8 | 10 | Closest to Epic 2 Phase 5; no meeting hours listed: ask |
+| 27 | Testing for Epistemic Sycophancy (Imperial / Google DeepMind) | Epistemics | 8 | 10 | Applying for the **technical role** (pipeline, judge, mixed-effects analysis); answer Q2 and Q3. Closest to Epic 2 Phase 5; no meeting hours listed: ask |
 | 3 | Understanding Misalignment Science in Agent Swarms (MATS) | Multi-agent | 8 | 15 | Prefers UK time zone; team of 5 |
 | 14 | Concordia Models of Social Norm Dynamics (Google DeepMind) | Multi-agent | 8 | 10 | Single fellow, PhD-intern autonomy: suits a self-directed applicant |
 | 24 | Multi-Agent Security (UCL) | Multi-agent | 8 | 20 | Collusion and steganography fit the information-theory and cryptography background; UK daytime |
