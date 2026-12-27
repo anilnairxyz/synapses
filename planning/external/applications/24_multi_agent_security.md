@@ -58,7 +58,7 @@ What it tests: independent judgement. 200 words.
 ## Q3 — points to consider
 
 - 50 words plus one link: pick the piece that best shows your own contribution.
-- **Check the Apart infohazard hold first.** Apart asked not to publish the project or repo externally until its review finishes. A link in a private application is probably fine, but confirm with Apart, or link work that's already public (the lifeandtimes posts: Phase 1 confidence audit, Epic 1 VAE and SSL posts). This applies to every application.
+- Candidates: the Apart report and repo (Phase 2), the Phase 1 confidence audit, or the lifeandtimes posts. Choose the one where your individual contribution is clearest.
 
 ## Fit, for the record
 
