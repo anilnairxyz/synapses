@@ -8,3 +8,4 @@ One file per project: what the project wants, and points and evidence to cover. 
 |---:|---|---|---|
 | 4 | 27 | Testing for Epistemic Sycophancy in LLMs (technical role) | [27_epistemic_sycophancy.md](27_epistemic_sycophancy.md) |
 | 35 | 8 | Ambitious Science of Model Psychology (Geodesic) | [08_model_psychology.md](08_model_psychology.md) |
+| 85 | 14 | Concordia Models of Social Norm Dynamics (Google DeepMind) | [14_concordia.md](14_concordia.md) |
