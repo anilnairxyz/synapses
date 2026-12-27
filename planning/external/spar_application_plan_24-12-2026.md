@@ -3,6 +3,8 @@
 **Decision date:** 24 December 2026 (revised the same day after review: ~8 applications, two preparation streams)  
 **Application deadline:** 13 January 2027 (as established in our earlier catalogue review; reconfirm on the [SPAR website](https://sparai.org/projects/sp27/) before submission).
 
+> **Revised 2026-12-27:** applications only. SPAR (about 8) and MATS are to be completed by **3 January 2027**; the user returns to contract work on 4 January. Streams A and B (section 6) are **not** done before submission: they are deferred to after the applications, as Synapses work at a sustainable pace. Applications use existing evidence (Apart sprint, Phases 1 and 1B, Epic 1). The order in section 7 is superseded: the user is re-selecting the final eight; #26 moves to position 8.
+
 ## 1. Objective and constraints
 
 Use SPAR as an external research framework for the next substantial stage of Synapses, moving towards frontier-relevant scientific research. Synapses remains an independent personal research programme.
