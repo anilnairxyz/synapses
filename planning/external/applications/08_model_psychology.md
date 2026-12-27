@@ -2,6 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
+- **Priority:** 35 (scale 1–100, lower = more compelling).
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2sfvkecatyheh801hcxwq/
 - **Host:** Geodesic Research, a UK-based technical AI safety organisation focused on compute-intensive alignment research (alignment pretraining: https://alignmentpretraining.ai/). Supervisors: Ryan Lundqvist and Puria Radmard (Members of Technical Staff). Puria Radmard is a co-author of the Alignment Pretraining paper below.
 - **Commitment:** 15+ hrs/week; Detailed Guidance (2+ hr/week); weekly 1:1 with Ryan (more if needed), fellows meet each other more often; team of 6. Optional in-person collaboration in SF/UK. No meeting hours listed (UK organisation).

@@ -2,6 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be written by Anil, in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
+- **Priority:** 4 (scale 1–100, lower = more compelling; topic, mentors, location, chances).
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2xy4df4abbhp79gsazg27/
 - **Mentors:** Benjamin Henke (philosophy of AI, Imperial / University of London), Elizaveta Tennant (Google DeepMind; first author of the predecessor study, designed and ran its pipeline; works most closely with the technical fellow).
 - **Role:** technical (one of two fellows; one slot).
