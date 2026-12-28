@@ -32,11 +32,10 @@ Notes for writing the application, not the answers. The selection answers must b
 Checked in the repo:
 - **LoRA fine-tuning on Qwen:** E5 (`experiments/epic2/phase2_confidence_gap/lora_confidence.py`, rank 16, Qwen3-1.7B) with a shuffled-label control.
 - **Directions and probes:** Phase 1B hidden-state probes (`experiments/epic2/phase1_confidence/probe.py`), base vs instruct, across layers; E4B steering along a probe direction with a random-direction control (a null result, reported).
-- **SAEs:** Epic 1 Phase 3 (`experiments/epic1/phase3_sae/`) on your own models' representations.
 - **ML fundamentals:** Epic 1 trained VAEs and SimCLR, SimSiam and VICReg from scratch; signal processing, optimisation and information theory. Training dynamics and "how features emerge across checkpoints" is literally Epic 1's longitudinal question.
 - **Honest negatives:** the steering null result and the reviewers' ownership-vs-verification caveat, both reported.
 - **Epic fit:** this is Epic 4 Phase 5 (how post-training changes representations) using Epic 3 tools.
-- **Gap:** no RL fine-tuning yet; SAEs on LLMs not yet done.
+- **Gap:** no RL fine-tuning and no SAE work yet (Epic 1 Phase 3 is planned, not started); both are listed as pluses, not must-haves.
 
 ## Q — points to cover
 
