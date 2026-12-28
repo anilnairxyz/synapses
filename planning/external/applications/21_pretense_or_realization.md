@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** 13 (scale 1–100, lower = more compelling). Interesting and achievable; meeting hours and time commitment are workable; closely aligned with the Epic 2 work.
+- **Priority:** 26 (scale 1–100, lower = more compelling). Interesting and achievable; meeting hours and time commitment are workable; closely aligned with the Epic 2 work. #16 (same group) is similar and stronger; both rank below #3 on aspiration and post-project door openings.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w32scffq29p3wt9b4tgh95/
 - **Mentors:** Billie Postlmayr (Berlin-based ML engineer, six years on post-training; former SPAR fellow on this work), Jake Ushida (CS student, University of Melbourne; built the project's eval suite as a Fall 2026 fellow), Juan Cadile (philosophy PhD student, University of Rochester; philosophy of mind meets mechanistic interpretability; also on #16 "Do models introspect?"). https://juancadile.com
 - **Commitment:** 10+ hrs/week; Guidance / Detailed Guidance (1–2+ hr/week); weekly team meeting plus biweekly 1:1s; team of 6. Meetings 15:00–20:00 UTC.

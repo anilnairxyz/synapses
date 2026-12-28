@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** to be set. Reviewed 2026-12-28: very similar to #21 and for the same reasons, but more relevant and better than #21; both rank below #3 on aspiration and post-project "door openings" (mentor profiles).
+- **Priority:** 23 (scale 1–100, lower = more compelling). Very similar to #21 and for the same reasons, but more relevant and better; both rank below #3 on aspiration and post-project "door openings" (mentor profiles).
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2tmynead8tfpna2xwbeje/
 - **Mentors:** Juan Cadile (philosophy PhD student, University of Rochester; philosophy of mind meets mechanistic interpretability; mentored three SPAR projects in Fall 2026; also a mentor on #21), Jens Kipper (Associate Professor of Philosophy, Rochester; Juan's advisor), Nick Meyer (Pivotal Fellow, on leave from a CS Master's at Columbia; Cambridge Digital Minds). Their framework: https://lmintrospection.com (presented at NYU's Workshop on Introspection and Self-Report in Language Models; BlueDot rapid grant).
 - **Commitment:** 10+ hrs/week; Guidance (1+ hr/week) or Detailed Guidance (2+ hr/week); team of 3 fellows, one per strand; weekly team meeting plus a one-on-one every two weeks. **Meeting hours:** US Eastern daytime, roughly 15:00–23:00 UTC, exact slot set with the team.

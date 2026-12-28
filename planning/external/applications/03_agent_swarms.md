@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** 24 (scale 1–100, lower = more compelling; re-rated from 16 on 2026-12-28). Interesting topic; MATS-affiliated mentors; values software engineering; good mentorship and direction; hours and time zone favourable.
+- **Priority:** 17 (scale 1–100, lower = more compelling). Interesting topic; MATS-affiliated mentors; values software engineering; good mentorship and direction; hours and time zone favourable.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w36h2cf18r1gcgnexzrzfq/
 - **Full project description:** a Google Doc linked from the page (https://docs.google.com/document/d/16E0nEiodnxBQ7GFfMksgUPMEnIOelimUpdpS994w9SQ/edit). It needs a Google sign-in, so these notes don't cover it: read it before writing.
 - **Mentors:** Sree Sharvesh (MATS scholar with the UK AISI Red Team; high-stakes AI control, monitoring, loss of control; previously AI control with Redwood via the Pivotal Fellowship; SPAR mentor). Thao Pham (MATS fellow; multi-agent control, loss-of-control risk from rogue internal deployment; co-author of Red-teaming Multi-agent Attacks and GT-HarmBench, NeurIPS 2026; co-mentored a SPAR Fall 2026 project on in-the-wild AI control, which this extends). https://thaopham.dev/
