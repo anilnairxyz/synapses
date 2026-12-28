@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** 54 (scale 1–100, lower = more compelling). Compared with #27: more hours (20+, at the ceiling), a purely university project, solo work (each fellow leads their own project), lower chances.
+- **Priority:** 42 (scale 1–100, lower = more compelling). Strongest academic door-opener on the list, and the information-theory and cryptography background is a listed strength. Against: more hours (20+, at the ceiling), a purely university project, solo work (each fellow leads their own project), lighter mentorship, lower chances. Below #8 on topic and future value.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2wx1xetb8c05jvcg95p9x/
 - **Mentor:** Christian Schroeder de Witt, tenured Associate Professor for AI and Information Security, UCL; Witt Lab (https://wittlab.ai). Additional supervision offered by Witt Lab members.
 - **Commitment:** **20+ hrs/week**; Guidance (1+ hr/week) / limited involvement; team of 3, but each fellow leads their own project by default. Meetings: "flexible, but during UK day time".

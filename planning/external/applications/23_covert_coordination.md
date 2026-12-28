@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** 36 (scale 1–100, lower = more compelling). Interesting topic; unsure about the research group (Parallax); convenient time zone, but 20+ hrs/week borders on too much; experiments largely pre-defined (could be good or bad); game theory interesting but little experience in it.
+- **Priority:** 47 (scale 1–100, lower = more compelling). Interesting topic; unsure about the research group (Parallax); convenient time zone, but 20+ hrs/week borders on too much; experiments largely pre-defined (could be good or bad); game theory interesting but little experience in it. Below #24, which is in the same 20+ hour band with a stronger mentor and fit.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w30h19e8jvkkhfk7m6f6nz/
 - **Host:** Parallax (https://parallx.ai), a European nonprofit research lab on scalable white-box auditing for AI agents: making evidence about models' internal beliefs, goals and plans a standard part of frontier safety evaluations. Current focus: locating pivotal steps in long agentic traces; eliciting agents' beliefs with probes, lenses and verbalisers. Founding team with prior experience at AWS, Meta, MATS and UK AISI.
 - **Supervisors:** Mario Giulianelli (co-founder and Scientific Director); external collaborators Lennart Luettgau, Konstantinos Voudouris, Vanessa Cheung, Jorge Perez (UK AISI) and Philipp Altmann (UCL).

@@ -174,7 +174,7 @@ Chances: Good
 Generalisation science / Alignment · Stuart Armstrong, Swaraag Sistla · Hopecraft AI
 Commitment: 15 hrs/week · Mentorship: 2+ hrs/week
 6/10
-Topic: Tnteresting
+Topic: Interesting
 Chances: Average
 
 26. Understanding Self-Awareness in LLMs
