@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** to be set. The problem, chances and time zone are favourable; the mentor profile is less strong, so it sits with the Rochester projects (#16, #21).
+- **Priority:** 26 (scale 1–100, lower = more compelling). The problem, chances and time zone are favourable; the mentor profile is less strong, so it sits with #16 rather than with #3.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2vdfmekesbb516rxpz7qh/
 - **Mentor:** Hailey Trier (independent). DPhil in cognitive and computational neuroscience of decision-making, Oxford (human vigilance); neuromorphic computing at Google X; proprietary AI models at SandboxAQ; frontier model evaluations in forward-deployed settings; Fall 2026 SPAR fellow on the reliability of human oversight. Expertise: building and evaluating AI for high-stakes decisions (medicine, law).
 - **Commitment:** 15+ hrs/week; Guidance (1+ hr/week); team of 2–3. Weekly 30–60 minute call, optional individual meetings and co-working sessions, Slack. No meeting hours listed.

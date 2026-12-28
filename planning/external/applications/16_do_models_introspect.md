@@ -65,7 +65,7 @@ Both steering and LoRA match their must-have; link one and mention the other.
 
 ## Things to settle
 
-- **#16 and #21 share a mentor (Juan Cadile).** Applying to both is allowed, but the same person may read both applications. Make them clearly distinct (different strand, different study), or apply to only one and free a slot.
+- **#21 shares a mentor (Juan Cadile)** and is set aside, so this is the only application to the group.
 - Meeting hours: 15:00–23:00 UTC, US Eastern daytime; a slot early in that window (15:00–17:00 UK) is within your day, later ones are evenings.
 
 ## Before writing
