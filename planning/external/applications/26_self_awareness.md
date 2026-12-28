@@ -5,7 +5,7 @@ Notes for writing the application, not the answers. The selection answers must b
 - **Priority:** 9 (scale 1–100, lower = more compelling). Very close to heart; good mentorship, project definitions, hours and (probably) timezone; decent chances.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2y054fczt773nhgnk1xea/
 - **Mentor:** Christopher Ackerman (MATS Research; independent). Senior Research Manager at MATS; has mentored for SPAR and Sentient Futures, with mentored work at top conferences and workshops. PhD in Neuroscience, MS in CS/ML, BA in English Literature; formerly software engineering, data science and Quantitative User Researcher at Google. Site: https://cma1114.github.io/
-- **Commitment:** 16+ hrs/week; Detailed Guidance (2+ hr/week/mentee) or Guidance (1+ hr/week/mentee); team of 4 fellows. No meeting hours listed: ask (likely US-based; a US morning is a UK afternoon).
+- **Commitment:** 16+ hrs/week; Detailed Guidance (2+ hr/week/mentee) or Guidance (1+ hr/week/mentee); team of 4 fellows. No meeting hours listed. Mentor is in San Francisco (UTC−8; −7 in summer): his 9:00 is 17:00 UK, so weekly meetings will most likely fall in the UK early evening. Accepted by the applicant as worth it for this project (2026-12-28).
 - **Tag:** "Fewer applications so far" (as of 2026-12-28).
 - **Deadline:** 13 January 2027, end of day AoE (personal target: 3 January).
 
@@ -92,7 +92,7 @@ What it tests: critical reading. 500 words: probably one or two main critiques d
 - Psychology/cognitive-science interest: he asks for it explicitly. Mention anything genuine (reading on metacognition, consciousness, the PSM, Epic 6 interests).
 - "Appropriate use of coding agents": he names it; one honest line on how you use them (and verify their work) is worth having somewhere.
 - Theory of change: he asks for a personal one. Prepare one or two sentences, reusable across applications.
-- Meeting hours: ask.
+- Meeting hours: San Francisco based; expect UK early-evening meetings (accepted).
 
 ## Before writing
 
