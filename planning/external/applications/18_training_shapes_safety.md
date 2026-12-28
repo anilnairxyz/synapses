@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** to be set (40s–50s). Similar to #8 in approach and intent, but academic and US-based; asks for solid ML fundamentals, a relative weakness.
+- **Priority:** 38 (scale 1–100, lower = more compelling). Similar to #8 in intent, but academic and US-based. Hands-on fit is strong (LoRA on Qwen, probe directions, steering, controls); low hours (10+). Gaps: RL fine-tuning and SAEs, both pluses rather than must-haves.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2yvkae38rbebdhng6kh8z/
 - **Mentor:** Guannan Qu, Associate Professor of Electrical and Computer Engineering, Carnegie Mellon University (background in ML, RL and control). Group works on how data, architecture and training dynamics shape representations and behaviour: BLOCK-EM (ICML 2026), Representational Effective Theory (macrostates to predict and steer sycophancy, alignment faking, reward hacking), internal planning in LLMs (ICLR 2026). https://www.guannanqu.com/
 - **Commitment:** 10+ hrs/week; Guidance (1+ hr/week); team of 2; weekly meeting. No meeting hours listed (Pittsburgh, US Eastern: a US morning is a UK afternoon).
