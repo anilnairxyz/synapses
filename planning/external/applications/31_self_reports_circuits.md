@@ -2,7 +2,7 @@
 
 Notes for writing the application, not the answers. The selection answers must be in the applicant's own words (SPAR: "AI-written answers are not allowed").
 
-- **Priority:** to be set (thirties). Model welfare framing is new and a little strange, but it ticks many other boxes; 5–10 hours a week is comfortable.
+- **Priority:** 30 (scale 1–100, lower = more compelling). Model welfare framing is new and a little strange, but it ticks many other boxes; 5–10 hours a week is comfortable.
 - **Project page:** https://sparai.org/projects/sp27/spar_project_01m9w2vbwmeweafgqk46jycgx8/
 - **Mentor:** Josh Fonseca, Member of Technical Staff at Anthropic (alignment); previously an Anthropic Fellow on character training and model welfare. Papers: *Steering Awareness* (COLM 2026: models can learn to detect steering injected into their own activations), *Item Response Theory for AI Safety* (192 models), *Measuring Activation Control in Large Language Models*; the Neuron Persona Library (4.4M neurons, nine open models). Six years as a software engineer before research; "especially happy to work with mentees making a similar transition from engineering." https://jfr.dev/
 - **Commitment:** 5–10 hrs/week (the listing says "1+"; the description says 5 to 10); Detailed Guidance (2+ hr/week); team of 2; weekly results review, close help with writing. No meeting hours listed: ask.
