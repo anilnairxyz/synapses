@@ -3,7 +3,7 @@
 **Decision date:** 24 December 2026 (revised the same day after review: ~8 applications, two preparation streams)  
 **Application deadline:** 13 January 2027 (as established in our earlier catalogue review; reconfirm on the [SPAR website](https://sparai.org/projects/sp27/) before submission).
 
-> **Revised 2026-12-27:** applications only. SPAR (about 8) and MATS are to be completed by **3 January 2027**; the user returns to contract work on 4 January. Streams A and B (section 6) are **not** done before submission: they are deferred to after the applications, as Synapses work at a sustainable pace. Applications use existing evidence (Apart sprint, Phases 1 and 1B, Epic 1). The order in section 7 is superseded: the user is re-selecting the final eight; #26 moves to position 8.
+> **Revised 2026-12-30:** applications only. SPAR (nine projects, section 4) and MATS are to be completed by **3 January 2027**; the user returns to contract work on 4 January. Streams A and B (section 6) are deferred to after the applications. Applications use existing evidence (Apart sprint, Phases 1 and 1B, Epic 1). Sections 3 and 7 are superseded by section 4.
 
 ## 1. Objective and constraints
 
@@ -82,22 +82,23 @@ These tiers record the assessment of all 30 projects; the final batch of about e
 
 #4 Reward Hacking Awareness (5, Good); #5 Permission Cascades (4, Poor); #6 Shape of Misalignment (4, Good); #7 Inter-Agent Communication (6, Good, timezone issue); #9 Seeing the Flock (5, Average, timezone issue); #10 Interpretability-Assisted Scalable Oversight (6, Good, timezone issue); #12 Simulated World and Internet (5, Average, timezone issue); #25 Auto-repairing Goodhart Problems (6, Average); #30 Emerging Agent-to-Agent Interaction Paradigms (6, Average).
 
-## 4. Final batch (proposed, for confirmation)
+## 4. Final batch
 
-About eight applications, each tailored: mentors select mainly on the selection answers, which must be written in the applicant's own words. At 2–4 hours per application, eight is roughly 20–30 hours.
+Nine applications: the eight highest-priority projects plus #29 (no selection questions, so the general form only). Priorities, reasons and per-project notes: [`applications/README.md`](applications/README.md).
 
-| # | Project | Cluster | Score | Hours | Notes |
-|---|---|---|---:|---:|---|
-| 8 | Ambitious Science of Model Psychology (Geodesic) | Model psychology | 8 | 15 | 2+ h/wk; mentor keen on people new to the field |
-| 21 | Pretense or Realization? (Rochester) | Model psychology | 8 | 10 | Internals strand uses patching and probes; meets 15:00–20:00 UTC |
-| 26 | Understanding Self-Awareness in LLMs (Ackerman) | Model psychology | 8 | 16 | No meeting hours listed: ask |
-| 27 | Testing for Epistemic Sycophancy (Imperial / Google DeepMind) | Epistemics | 8 | 10 | Applying for the **technical role** (pipeline, judge, mixed-effects analysis); answer Q2 and Q3. Closest to Epic 2 Phase 5; no meeting hours listed: ask |
-| 3 | Understanding Misalignment Science in Agent Swarms (MATS) | Multi-agent | 8 | 15 | Prefers UK time zone; team of 5 |
-| 14 | Concordia Models of Social Norm Dynamics (Google DeepMind) | Multi-agent | 8 | 10 | Single fellow, PhD-intern autonomy: suits a self-directed applicant |
-| 24 | Multi-Agent Security (UCL) | Multi-agent | 8 | 20 | Collusion and steganography fit the information-theory and cryptography background; UK daytime |
-| 23 | Monitoring Covert Coordination (Parallax) | Multi-agent | 8 | 20 | 10:00–18:00 GMT; second and last 20+ hour project |
+| Rank | Priority | # | Project | Hours |
+|---:|---:|---|---|---:|
+| 1 | 4 | 27 | Testing for Epistemic Sycophancy in LLMs (technical role) | 10+ |
+| 2 | 9 | 26 | Understanding Self-Awareness in LLMs (Ackerman) | 16+ |
+| 3 | 17 | 3 | Understanding Misalignment Science in Agent Swarms | 15+ |
+| 4 | 19 | 36 | Making Values Persist Through Reinforcement Learning | 10+ |
+| 5 | 23 | 16 | Do Models Introspect? | 10+ |
+| 6 | 26 | 15 | Exploring Obfuscation Controllability | 15+ |
+| 7 | 30 | 31 | Do Self-Reports, Choices, and Emotion Vectors Share Circuits? (Fonseca) | 5–10 |
+| 8 | 34 | 8 | Ambitious Science of Model Psychology (Geodesic) | 15+ |
+| 9 | 44 | 29 | Separating Activation Content from Verbaliser Knowledge (Parallax) | 20+ |
 
-Balance: four model psychology/epistemics, four multi-agent; two 20+ hour projects (the agreed maximum). Reserves if a check fails: #15 Exploring Obfuscation Controllability (8, 15 h, Guidance 1+ h/wk), #22 Replicating and Stress-testing (7, 12 h), #13 Model Organisms of Multi-Agent Alignment (8, 20 h, only if #23 or #24 drops).
+**How SPAR applications work** ([project advisor](https://sparai.org/apply/advisor), checked 2026-12-30): one application covers all projects. The applicant picks projects, ranks them, and answers each project's selection question; each project is reviewed independently by its mentor. The first-ranked project is shown to its mentor as the top choice (frozen when applications close); mentors never see the rest of the ranking. Fall 2026 acceptance (at least one offer): 1–2 projects 10%, 3–5 15%, 6–10 20%. Whether a submitted application can be edited or extended later is not stated: check on the form before submitting.
 
 ## 5. Application practice
 
